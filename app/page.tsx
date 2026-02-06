@@ -44,15 +44,37 @@ export default function Home() {
 
   // Load from localStorage
   useEffect(() => {
-    const saved = localStorage.getItem("bookmarks");
-    if (saved) {
-      try {
-        setBookmarks(JSON.parse(saved));
-      } catch (e) {
-        console.error("Failed to load bookmarks", e);
+    const initBookmarks = async () => {
+      const saved = localStorage.getItem("bookmarks");
+      if (saved) {
+        try {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            setBookmarks(parsed);
+            setMounted(true);
+            return;
+          }
+        } catch (e) {
+          console.error("Failed to load bookmarks", e);
+        }
       }
-    }
-    setMounted(true);
+
+      // If no saved bookmarks or failed to parse, load defaults
+      try {
+        const response = await fetch("/default-bookmarks.json");
+        if (response.ok) {
+          const defaults = await response.json();
+          setBookmarks(defaults);
+          // Save defaults to localStorage right away to prevent refetching
+          localStorage.setItem("bookmarks", JSON.stringify(defaults));
+        }
+      } catch (e) {
+        console.error("Failed to fetch default bookmarks", e);
+      }
+      setMounted(true);
+    };
+
+    initBookmarks();
   }, []);
 
   // Save to localStorage
