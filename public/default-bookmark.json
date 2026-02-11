@@ -1,119 +1,170 @@
 [
   {
+    "id": "b-1",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "깃허브",
     "url": "https://github.com/",
     "logoUrl": "",
-    "id": "7d8a5777-2459-476c-ba64-75b110869027",
+    "memo": "",
     "createdAt": 1770363201406
   },
   {
+    "id": "b-2",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "딥엘",
     "url": "https://www.deepl.com/",
     "logoUrl": "",
-    "id": "3a37ffcd-3a7d-4155-a96b-ecf7e5c3a330",
+    "memo": "",
     "createdAt": 1770353542836
   },
   {
+    "id": "b-3",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "KIND 공시",
     "url": "https://kind.krx.co.kr",
     "logoUrl": "",
-    "id": "d121d730-3420-4960-ae6a-1ed8976d851a",
+    "memo": "",
     "createdAt": 1770353525179
   },
   {
+    "id": "b-4",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "Dart 전자공시",
     "url": "https://dart.fss.or.kr",
     "logoUrl": "",
-    "id": "e5564927-874f-4c6a-9090-d857cd96ae5b",
+    "memo": "",
     "createdAt": 1770353504360
   },
   {
+    "id": "b-5",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "네이버지도",
     "url": "https://map.naver.com/p/",
     "logoUrl": "",
-    "id": "5d69fb43-5240-4b0a-8593-048632c344a5",
+    "memo": "",
     "createdAt": 1770353477304
   },
   {
+    "id": "b-6",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "구글드라이브",
     "url": "https://drive.google.com/drive/u/0/my-drive",
     "logoUrl": "",
-    "id": "2f2d82dd-f212-4d86-b186-44d0e8144648",
+    "memo": "",
     "createdAt": 1770353463448
   },
   {
+    "id": "b-7",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "다음",
     "url": "https://www.daum.net",
     "logoUrl": "",
-    "id": "07bddd87-6768-4df1-b532-00f6077c5e1d",
+    "memo": "",
     "createdAt": 1770353420357
   },
   {
+    "id": "b-8",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "X",
     "url": "https://x.com/home",
     "logoUrl": "",
-    "id": "8ecf2100-9b3f-4af9-99b8-ff6d18848eeb",
+    "memo": "",
     "createdAt": 1770353403211
   },
   {
+    "id": "b-9",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "스레드",
     "url": "https://www.threads.com",
     "logoUrl": "",
-    "id": "6b212473-6348-4431-b0e9-f78a94205b8d",
+    "memo": "",
     "createdAt": 1770353392659
   },
   {
+    "id": "b-10",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "그룹웨어",
     "url": "https://gw.fnguide.com/",
     "logoUrl": "",
-    "id": "016f1cac-e3c6-477f-b73a-d729a7ee4af5",
+    "memo": "",
     "createdAt": 1770353364280
   },
   {
+    "id": "b-11",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "유튜브",
     "url": "https://www.youtube.com",
     "logoUrl": "",
-    "id": "086f6ba9-7316-4ef6-8b8e-19ab1eb0a05b",
+    "memo": "",
     "createdAt": 1770353346195
   },
   {
+    "id": "b-12",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "트레이딩뷰",
     "url": "https://kr.tradingview.com",
     "logoUrl": "",
-    "id": "7a8c8eba-61f8-4487-aa52-9526e3032598",
+    "memo": "",
     "createdAt": 1770353326302
   },
   {
+    "id": "b-13",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "GitLab",
     "url": "https://igit.fnguide.com",
     "logoUrl": "",
-    "id": "d0ecca37-d68f-4aa5-9e1e-5341e4f925fc",
+    "memo": "",
     "createdAt": 1770353300734
   },
   {
+    "id": "b-14",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "와이즈리포트",
     "url": "https://www.wisereport.co.kr",
     "logoUrl": "",
-    "id": "8414efdb-3276-48d3-8eec-c949524adf07",
+    "memo": "",
     "createdAt": 1770344244841
   },
   {
+    "id": "b-15",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "에프앤가이드",
     "url": "https://www.fnguide.com",
-    "id": "ea04c13f-1b99-4950-8eff-4021a97e3158",
-    "createdAt": 1770343379082,
-    "logoUrl": "https://www.fnguide.com/favicon.ico?v=20251020"
+    "memo": "",
+    "logoUrl": "https://www.fnguide.com/favicon.ico?v=20251020",
+    "createdAt": 1770343379082
   },
   {
+    "id": "b-16",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "구글",
     "url": "https://www.google.com",
-    "id": "9dd79758-1e8b-4e3f-b36c-6a5ccf479389",
+    "memo": "",
     "createdAt": 1770342942589
   },
   {
+    "id": "b-17",
+    "category": "bookmark",
+    "groupId": "b-default",
     "title": "네이버",
     "url": "https://www.naver.com",
-    "id": "181b18b9-e1e5-4c02-b925-301c1e518813",
+    "memo": "",
     "createdAt": 1770342928158
   }
 ]

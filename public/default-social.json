@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s-1",
+    "category": "sns",
+    "groupId": "s-default",
+    "title": "Quantiwise_전체 메뉴 소개",
+    "url": "https://youtu.be/d8qC33KqINU?si=sJoZBEUFeIMk9z72",
+    "description": "Quantiwise의 메뉴에 대해 간단하게 소개",
+    "imageUrl": "https://i.ytimg.com/vi/d8qC33KqINU/maxresdefault.jpg",
+    "source": "youtube",
+    "status": "unread",
+    "tags": ["Quantiwise", "FnGuide"],
+    "rating": 0,
+    "memo": "퀀티와이즈 소개",
+    "createdAt": 1700000000002
+  },
+  {
+    "id": "s-2",
+    "category": "sns",
+    "groupId": "s-default",
+    "title": "DataGuide 설치 방법과 제공 DataList",
+    "url": "https://youtu.be/PHfBUT73lGw?si=ho1PL0P9jagdOHtf",
+    "description": "DataGuide 설치방법과 제공 DataList 대한 설명입니다",
+    "imageUrl": "https://i.ytimg.com/vi/PHfBUT73lGw/maxresdefault.jpg",
+    "source": "youtube",
+    "status": "reading",
+    "tags": ["DataGuide", "FnGuide"],
+    "rating": 4,
+    "memo": "데이터가이드 소개",
+    "createdAt": 1700000000003
+  }
+]
